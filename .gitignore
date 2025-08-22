@@ -12,10 +12,12 @@
 
 # testing
 /coverage
+/.vscode/
 
 # next.js
 /.next/
 /out/
+
 
 # production
 /build
@@ -42,3 +44,4 @@ next-env.d.ts
 
 # Sentry Config File
 .env.sentry-build-plugin
+

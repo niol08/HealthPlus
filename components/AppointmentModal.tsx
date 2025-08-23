@@ -32,7 +32,7 @@ const AppointmentModal = ({
         <Button
           variant='ghost'
           className={`capitalize ${
-            type === 'schedule' && 'text-green-500'
+            type === 'schedule' && 'text-green-500 hover:text-green-500'
           } cursor-pointer`}
         >
           {type}
